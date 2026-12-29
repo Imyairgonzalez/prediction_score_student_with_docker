@@ -1,6 +1,6 @@
 #  Prediction Score Students 
 
-In this repository applied EDA at the data, train a Machine Learning Model to predict the score a students with many features, later connect with an API and deploy with Docker.
+In this repository applied EDA at the data, train a Machine Learning Model to predict the score a students with many features, later connect Mlflow with an API and deploy with Docker.
 
 ![Mlflow  ]()
 
