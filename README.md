@@ -5,7 +5,7 @@ In this repository applied EDA at the data, train a Machine Learning Model to pr
 
 ![Mlflow ](https://github.com/Imyairgonzalez/prediction_score_student_with_docker/blob/d2e6dafc7d8ed278ee906d666f47226463485d3d/mlflow_table.png)
 
-## 🛠️ Tecnologías
+##  Tecnologías
 
 **Framework:**
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" height="40" alt="Docker" />
@@ -16,7 +16,7 @@ In this repository applied EDA at the data, train a Machine Learning Model to pr
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/scikitlearn/scikitlearn-original.svg" height="40" alt="Scikit-Learn" />
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" height="40" alt="Pandas" />
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg" height="40" alt="NumPy" />   
-## 📁 Estructura
+##  Estructura
 
 
 ```text
@@ -47,7 +47,7 @@ In this repository applied EDA at the data, train a Machine Learning Model to pr
 └── train_model.py
 ```
 
-## ⚙️ Instalación y Uso
+##  Instalación y Uso
 
 1. **Clonar el repositorio:**
    ```bash
@@ -63,11 +63,11 @@ In this repository applied EDA at the data, train a Machine Learning Model to pr
 
 3. **Conexicon al servicio:**
    ```
-   http://http://0.0.0.0:8000/docs
+   http://0.0.0.0:8000/docs
    ```
 
 
-## 🔌 Individual Predict.
+## Predict.
 
 **Entrada (`Request Body`):**
 ```json
