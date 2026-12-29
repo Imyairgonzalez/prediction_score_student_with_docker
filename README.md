@@ -3,13 +3,22 @@
 
 In this repository applied EDA at the data, train a Machine Learning Model to predict the score a students with many features, later connect with Mlflow and API and deploy with Docker.
 
-![Mlflow ](https://github.com/Imyairgonzalez/prediction_of_diabetes_with_docker-fast_api/blob/69edb4f35e516316f2ff285b07c0588c8537be66/body_predict.png)
+![Mlflow ](https://github.com/Imyairgonzalez/prediction_score_student_with_docker/blob/d2e6dafc7d8ed278ee906d666f47226463485d3d/mlflow_table.png)
 
 ## 🛠️ Tecnologías
-* **Framework:** Docker y FastAPI.
-* **Machine Learning:**  Mlflow, Scikit-Learn, Pandas, Numpy.
 
+**Framework:**
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" height="40" alt="Docker" />
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" height="40" alt="FastAPI" />
+
+**Machine Learning:**
+<img src="https://raw.githubusercontent.com/mlflow/mlflow/master/assets/icon.svg" height="40" alt="MLflow" />   
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/scikitlearn/scikitlearn-original.svg" height="40" alt="Scikit-Learn" />
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" height="40" alt="Pandas" />
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg" height="40" alt="NumPy" />   
 ## 📁 Estructura
+
+
 ```text
 .
 ├── Dockerfile
@@ -69,8 +78,7 @@ In this repository applied EDA at the data, train a Machine Learning Model to pr
   "Sample_Question_Papers_Practiced": 5
 }
 ```
-![Prediction ](https://github.com/Imyairgonzalez/prediction_of_diabetes_with_docker-fast_api/blob/69edb4f35e516316f2ff285b07c0588c8537be66/result_predict.png)
-
+![Prediction ](https://github.com/Imyairgonzalez/prediction_score_student_with_docker/blob/d2e6dafc7d8ed278ee906d666f47226463485d3d/api.png)
 
 **Salida (`Response`):**
 ```json
@@ -78,3 +86,6 @@ In this repository applied EDA at the data, train a Machine Learning Model to pr
   "prediction": 78
 }
 ```
+![Metricas de Desemepeño](https://github.com/Imyairgonzalez/prediction_score_student_with_docker/blob/d2e6dafc7d8ed278ee906d666f47226463485d3d/mlflow.png)
+
+
