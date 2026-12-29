@@ -1,7 +1,8 @@
 #  Prediction Score Students 
-![Diabetes Prediction ](https://github.com/Imyairgonzalez/prediction_of_diabetes_with_docker-fast_api/blob/69edb4f35e516316f2ff285b07c0588c8537be66/body_predict.png)
 
 In this repository applied EDA at the data, train a Machine Learning Model to predict the score a students with many features, later connect with an API and deploy with Docker.
+
+![Mlflow  ]()
 
 ## 🛠️ Tecnologías
 * **Framework:** Docker y FastAPI.
@@ -40,14 +41,14 @@ In this repository applied EDA at the data, train a Machine Learning Model to pr
 
 1. **Clonar el repositorio:**
    ```bash
-   git clone https://github.com/Imyairgonzalez/prediction_score_students_with_docker-fast_api
-   cd prediction_score_students_with_docker-fast_api
+   git clone https://github.com/Imyairgonzalez/prediction_score_student_with_docker
+   cd prediction_score_student_with_docker
    ```
 
 2. **Levantar el Contenedor:**
    ```bash
-   docker build -t prediction_score_students_with_docker-fast_api . 
-   docker run -d -p 8000:8000 prediction_score_students_with_docker-fast_api
+   docker build -t prediction_score_student_with_docker .
+   docker run -d -p 8000:8000 prediction_score_student_with_docker
    ```
 
 3. **Conexicon al servicio:**
@@ -56,7 +57,7 @@ In this repository applied EDA at the data, train a Machine Learning Model to pr
    ```
 
 
-## 🔌 Individual Predict.
+##  Prediction.
 
 **Entrada (`Request Body`):**
 ```json
@@ -67,7 +68,7 @@ In this repository applied EDA at the data, train a Machine Learning Model to pr
   "Sample_Question_Papers_Practiced": 0
 }
 ```
-![Prediction ](https://github.com/Imyairgonzalez/prediction_of_diabetes_with_docker-fast_api/blob/69edb4f35e516316f2ff285b07c0588c8537be66/result_predict.png)
+![Prediction Bodys](https://github.com/Imyairgonzalez/prediction_of_diabetes_with_docker-fast_api/blob/69edb4f35e516316f2ff285b07c0588c8537be66/result_predict.png)
 
 
 **Salida (`Response`):**
@@ -75,58 +76,4 @@ In this repository applied EDA at the data, train a Machine Learning Model to pr
 {
   "prediction": 78
 }
-```~
-~
-~
-~
-~
-~
-~
-~
-~
-~
-~
-~
-~
-~
-~
-~
-~
-~
-~
-~
-~
-~
-~
-~
-~
-~
-~
-~
-~
-~
-~
-~
-~
-~
-~
-~
-~
-~
-~
-~
-~
-~
-~
-~
-~
-~
-~
-~
-~
-~
-~
-~
-~
-~
-~
+```

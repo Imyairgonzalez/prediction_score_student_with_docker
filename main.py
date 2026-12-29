@@ -3,7 +3,7 @@ from pydantic import BaseModel
 import joblib
 import numpy as np
 
-app = FastAPI(title="Prediction Studen Price")
+app = FastAPI(title="Prediction Studen Score")
 model = joblib.load("app/prediction_studen_price.pkl")
 
 class StudentScore(BaseModel):
