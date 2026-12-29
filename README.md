@@ -43,7 +43,7 @@ In this repository applied EDA at the data, train a Machine Learning Model to pr
 1. **Clonar el repositorio:**
    ```bash
    git clone https://github.com/Imyairgonzalez/prediction_score_student_with_docker
-   cd pprediction_score_student_with_docker
+   cd prediction_score_student_with_docker
    ```
 
 2. **Levantar el Contenedor:**
@@ -77,58 +77,4 @@ In this repository applied EDA at the data, train a Machine Learning Model to pr
 {
   "prediction": 78
 }
-```~
-~
-~
-~
-~
-~
-~
-~
-~
-~
-~
-~
-~
-~
-~
-~
-~
-~
-~
-~
-~
-~
-~
-~
-~
-~
-~
-~
-~
-~
-~
-~
-~
-~
-~
-~
-~
-~
-~
-~
-~
-~
-~
-~
-~
-~
-~
-~
-~
-~
-~
-~
-~
-~
-~
+```
