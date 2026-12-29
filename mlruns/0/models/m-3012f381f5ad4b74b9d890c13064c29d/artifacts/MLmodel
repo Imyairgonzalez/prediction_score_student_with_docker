@@ -1,0 +1,32 @@
+artifact_path: /Users/imyairgonzalez/github/repositorios/prediction_score_student_with_docker/mlruns/0/models/m-3012f381f5ad4b74b9d890c13064c29d/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.14.3
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.10.0
+    skops_trusted_types: null
+is_signature_from_type_hint: false
+mlflow_version: 3.19.0
+model_id: m-3012f381f5ad4b74b9d890c13064c29d
+model_size_bytes: 733
+model_uuid: m-3012f381f5ad4b74b9d890c13064c29d
+prompts: null
+run_id: 6b3d760db14f4e0184f9ee94618be37a
+signature:
+  inputs: '[{"type": "long", "name": "Hours Studied", "required": true}, {"type":
+    "long", "name": "Previous Scores", "required": true}, {"type": "long", "name":
+    "Sleep Hours", "required": true}, {"type": "long", "name": "Sample Question Papers
+    Practiced", "required": true}]'
+  outputs: '[{"type": "tensor", "tensor-spec": {"dtype": "float64", "shape": [-1]}}]'
+  params: null
+type_hint_from_example: false
+utc_time_created: '2026-12-29 06:43:22.449742'
